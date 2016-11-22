@@ -1,1 +1,1 @@
-![](http://imgsrc.baidu.com/forum/w%3D580/sign=6cacb8c7a7c27d1ea5263bcc2bd4adaf/6c6a66061d950a7bba9b44a709d162d9f3d3c98d.jpg)
+which hurts more,the pain of hard work or the pain of regret?
