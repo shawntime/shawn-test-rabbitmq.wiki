@@ -7,6 +7,6 @@ yum -y install make gcc gcc-c++  kernel-devel m4 ncurses-devel openssl openssl-d
 
 
 ##### RabbitMQ默认参数
-> 访问地址：http:127.0.0.1:15672\t
-> 默认端口：5672\t
+> 访问地址：http:127.0.0.1:15672\r\n
+> 默认端口：5672\r
 > 用户名/密码：guest/guest
