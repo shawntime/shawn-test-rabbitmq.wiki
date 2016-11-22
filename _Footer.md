@@ -1,1 +1,1 @@
-which hurts more,the pain of hard work or the pain of regret?
+> **which hurts more,the pain of hard work or the pain of regret?**
