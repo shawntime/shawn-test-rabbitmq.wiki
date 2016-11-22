@@ -23,7 +23,12 @@ tar xvzf simplejson-3.10.0.tar.gz
 cd simplejson-3.10.0
 python setup.py install
 ```
-
+##### 安装RabbitMQ
+```
+#下载：http://www.rabbitmq.com/releases/rabbitmq-server/v3.5.7/
+cd /usr/local/service/
+tar zxvf 
+```
 ##### RabbitMQ默认参数
 * 访问地址：http:127.0.0.1:15672
 * 默认端口：5672
