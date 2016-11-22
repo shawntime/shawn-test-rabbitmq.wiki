@@ -4,4 +4,9 @@
 yum -y install make gcc gcc-c++  kernel-devel m4 ncurses-devel openssl openssl-devel xmlto
 ```
 * 下载安装Erlang：http://www.erlang.org/downloads
-* 
+
+
+##### RabbitMQ默认参数
+> 访问地址：http:127.0.0.1:15672
+> 默认端口：5672
+> 用户名/密码：guest/guest
