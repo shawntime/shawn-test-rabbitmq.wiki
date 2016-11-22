@@ -3,9 +3,9 @@
 ```
 yum -y install make gcc gcc-c++  kernel-devel m4 ncurses-devel openssl openssl-devel xmlto
 ```
-* 下载安装Erlang：http://www.erlang.org/downloads (otp_src_19.1.tar.gz)
 * 安装Erlang
 ```
+# 下载安装Erlang：http://www.erlang.org/downloads (otp_src_19.1.tar.gz)
 cd /usr/local/service/
 tar xvf otp_src_19.1.tar.gz
 cd otp_src_19.1
