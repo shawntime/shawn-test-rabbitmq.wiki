@@ -3,9 +3,16 @@
 ```
 yum -y install make gcc gcc-c++  kernel-devel m4 ncurses-devel openssl openssl-devel xmlto
 ```
-* 下载安装Erlang：http://www.erlang.org/downloads
-
-***
+* 下载安装Erlang：http://www.erlang.org/downloads (otp_src_19.1.tar.gz)
+* 安装Erlang
+```
+cd /usr/local/service/
+tar xvf otp_src_19.1.tar.gz
+cd otp_src_19.1
+./configure
+make
+make install
+```
 
 ##### RabbitMQ默认参数
 * 访问地址：http:127.0.0.1:15672\r\n
