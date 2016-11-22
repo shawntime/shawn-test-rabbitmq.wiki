@@ -14,7 +14,17 @@ make
 make install
 ```
 
+##### 安装Python、simplejson
+```
+yum -y install python
+#下载：https://pypi.python.org/pypi/simplejson#downloads
+cd /usr/local/service/
+tar xvzf simplejson-3.10.0.tar.gz
+cd simplejson-3.10.0
+python setup.py install
+```
+
 ##### RabbitMQ默认参数
-* 访问地址：http:127.0.0.1:15672\r\n
-* 默认端口：5672\r
+* 访问地址：http:127.0.0.1:15672
+* 默认端口：5672
 * 用户名/密码：guest/guest
