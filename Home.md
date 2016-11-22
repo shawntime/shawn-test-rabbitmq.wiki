@@ -1,1 +1,1 @@
-### 01 RabbitMQ安装
+#### [RabbitMQ安装](https://github.com/shawntime/test-rabbitmq/wiki/01-RabbitMQ%E5%AE%89%E8%A3%85)
