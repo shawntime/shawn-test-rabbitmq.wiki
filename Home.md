@@ -1,1 +1,1 @@
-Welcome to the test-rabbitmq wiki!
+01 RabbitMQ安装
